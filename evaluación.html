@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación</title>
+    <style>
+        /* Estilos generales para el formulario */
+        fieldset {
+            border: 2px solid #5F9EA0; /* Color azulado/gris */
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        legend {
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        input[type="text"], input[type="email"], input[type="date"], select, textarea {
+            width: 98%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body style="background-color: #FAF0E6;"> <p><a href="index.html">⬅️ Volver a la Página Principal</a></p>
+
+    <h1 style="font-size: 40px; font-family: Arial; color: blue; text-align: center;">EVALUACIÓN DE FÍSICA</h1>
+
+    <form action="#" method="POST" style="width: 80%; margin: auto;">
+        
+        <h2 style="font-size: 40px; font-family: Arial; color: blue; text-align: center;">Datos Personales</h2>
+        
+        <fieldset>
+            <label for="nombre">Nombre y Apellido:</label>
+            <input type="text" id="nombre" name="nombre_apellido" required>
+
+            <label for="grupo">Grupo:</label>
+            <input type="text" id="grupo" name="grupo" required>
+
+            <label for="ci">C.I.:</label>
+            <input type="text" id="ci" name="ci" required>
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="fecha">Fecha de Realizado:</label>
+            <input type="date" id="fecha" name="fecha_realizado" required>
+        </fieldset>
+
+        <h2 style="font-size: 40px; font-family: Arial; color: blue; text-align: center;">Cuestionario de Temas de Noveno (10 Preguntas)</h2>
+        
+        <fieldset>
+            <legend>Preguntas (5 tipos de preguntas distintas como mínimo)</legend>
+
+            <p>1. ¿Cómo se denomina a la rama de la Física que estudia el movimiento sin considerar sus causas?</p>
+            <input type="text" name="p1" required>
+
+            <p>2. ¿El tiempo es una magnitud escalar o vectorial?</p>
+            <input type="radio" id="p2a" name="p2" value="escalar" required><label for="p2a"> Escalar</label>
+            <input type="radio" id="p2b" name="p2" value="vectorial"><label for="p2b"> Vectorial</label>
+            <br><br>
+
+            <p>3. ¿Cuáles son características de todo vector? (Seleccione todas las correctas)</p>
+            <input type="checkbox" id="p3a" name="p3_modulo" value="modulo"><label for="p3a"> Módulo</label><br>
+            <input type="checkbox" id="p3b" name="p3_trayectoria" value="trayectoria"><label for="p3b"> Trayectoria</label><br>
+            <input type="checkbox" id="p3c" name="p3_direccion" value="direccion"><label for="p3c"> Dirección</label><br>
+            <input type="checkbox" id="p3d" name="p3_sentido" value="sentido"><label for="p3d"> Sentido</label><br>
+            <br>
+
+            <p>4. ¿Cuál es la unidad de la Fuerza en el Sistema Internacional?</p>
+            <select name="p4" required>
+                <option value="">-- Seleccionar --</option>
+                <option value="joule">Joule</option>
+                <option value="newton">Newton</option>
+                <option value="kilogramo">Kilogramo</option>
+            </select>
+            <br>
+
+            <p>5. Explique brevemente en qué consiste la Ley de la Inercia (Primera Ley de Newton).</p>
+            <textarea name="p5" rows="4" cols="50" required></textarea>
+            <br>
+
+            <p>6. ¿Cuál es la principal característica del Movimiento Rectilíneo Uniforme (MRU)?</p>
+            <input type="text" name="p6" required>
+
+            <p>7. La energía que posee un cuerpo debido a su posición (altura) se llama:</p>
+            <input type="radio" id="p7a" name="p7" value="cinetica" required><label for="p7a"> Cinética</label>
+            <input type="radio" id="p7b" name="p7" value="potencial"><label for="p7b"> Potencial</label>
+            <br><br>
+
+            <p>8. ¿Qué mide el concepto de Desplazamiento?</p>
+            <select name="p8" required>
+                <option value="distancia">Distancia recorrida sobre la trayectoria</option>
+                <option value="cambio_pos">Cambio de posición (punto inicial a final)</option>
+            </select>
+            <br>
+
+            <p>9. Si una partícula tiene una velocidad de $5$ metros por segundo, ingrese el valor en km/h.</p>
+            <input type="number" name="p9" required>
+            <br>
+
+            <p>10. Mencione dos ejemplos cotidianos de aplicación de la Segunda Ley de Newton.</p>
+            <textarea name="p10" rows="4" cols="50" required></textarea>
+            
+        </fieldset>
+
+        <p style="text-align: center;">
+            <input type="submit" value="Enviar Cuestionario" style="padding: 10px 20px; font-size: 16px; background-color: blue; color: white; border: none; cursor: pointer;">
+        </p>
+    </form>
+
+    <footer style="text-align: right; margin-top: 50px;">
+        &copy; 2025 - Faustina Pérez Camejo - Grupo 9-7
+    </footer>
+
+</body>
+</html>
